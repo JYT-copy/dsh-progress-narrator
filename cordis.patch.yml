@@ -1,0 +1,13 @@
+# dsh-progress-narrator bundle patch: one host-only row.
+# Two gates: `interval` weighted tool calls (read-only = 0.5, writes/exec = 1.5)
+# AND either `minGapSeconds` since the last checkpoint or a step slower than
+# `longToolSeconds`. Tune these three to trade chatter for signal.
+# The checkpoint asks for prose in the step's reply text — that is the only
+# channel the chat view renders; its own tool card would be folded away.
+- insert:
+    - id: progress-narrator
+      name: 'dsh-progress-narrator'
+      config:
+        interval: 8
+        minGapSeconds: 180
+        longToolSeconds: 120

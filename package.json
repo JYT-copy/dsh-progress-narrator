@@ -1,0 +1,47 @@
+{
+  "name": "dsh-progress-narrator",
+  "version": "0.4.0",
+  "description": "Periodically nudges the model to briefly tell the user what it just did, why, and what comes next",
+  "icon": "icon.svg",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "docs",
+    "tests",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "cordis",
+    "cordis-plugin",
+    "progress",
+    "narration",
+    "ux",
+    "agent"
+  ],
+  "author": "JYT",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JYT-copy/dsh-progress-narrator.git"
+  },
+  "homepage": "https://github.com/JYT-copy/dsh-progress-narrator#readme",
+  "bugs": {
+    "url": "https://github.com/JYT-copy/dsh-progress-narrator/issues"
+  }
+}
